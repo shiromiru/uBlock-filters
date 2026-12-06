@@ -540,3 +540,4 @@
 ||sumai.kintetsu-re.co.jp^$document
 ||lets-boatrace.jp^$document
 ||lihi.cc^$document
+||poptapjoy.com^$document
