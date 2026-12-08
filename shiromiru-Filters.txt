@@ -1,5 +1,7 @@
 ! Title: Z-Filters by UNKNOWN
 
+! 自分用フィルター
+
 ! 🔒Amazon・楽天・Yahoo等のアフィ・トラッキング系
 
 ||amazon.*^*ascsubtag=*^$document
