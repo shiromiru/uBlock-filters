@@ -543,3 +543,4 @@
 ||lets-boatrace.jp^$document
 ||lihi.cc^$document
 ||poptapjoy.com^$document
+||herosagagfun.site^$document
